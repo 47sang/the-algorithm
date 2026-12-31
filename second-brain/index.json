@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "updated_at": "2026-06-18",
+  "entries": [
+    {
+      "file": "foryou-pipeline-architecture-lessons.md",
+      "title": "For You 推荐全链路：大规模内容流系统的六条可迁移架构思想",
+      "type": "pattern",
+      "tags": ["推荐系统", "架构思想", "召回-排序-过滤", "声明式管线", "特征平台", "可见性过滤", "可迁移"],
+      "key_concepts": ["声明式管线Pipeline", "漏斗式两级排序", "异构多路召回", "特征Hydration", "启发式乘法因子", "可见性severity分层"],
+      "confidence": "high",
+      "status": "verified",
+      "relations": ["声明式管线编排模式", "漏斗式排序架构", "召回多样性陷阱", "特征平台设计", "可见性与正交过滤"]
+    }
+  ]
+}
